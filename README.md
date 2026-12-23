@@ -21,3 +21,11 @@ SQL 面试笔记。把题目、解法、易错点和复习记录放在这个仓�
 - 子查询与 CTE
 - 窗口函数
 - 日期与字符串
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1068-product-sales-analysis-i](https://github.com/clover404dev/sql-interview-notes/tree/main/1068-product-sales-analysis-i/) | Easy |
+<!---LeetCode Topics End-->
