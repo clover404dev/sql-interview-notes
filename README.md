@@ -28,4 +28,5 @@ SQL 面试笔记。把题目、解法、易错点和复习记录放在这个仓�
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1068-product-sales-analysis-i](https://github.com/clover404dev/sql-interview-notes/tree/main/1068-product-sales-analysis-i/) | Easy |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/clover404dev/sql-interview-notes/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 <!---LeetCode Topics End-->
